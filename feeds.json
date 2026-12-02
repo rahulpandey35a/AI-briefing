@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T15:41:31.967Z",
+  "generated": "2026-12-02T15:00:52.317Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-        "link": "https://arxiv.org/abs/2611.38066",
-        "date": "2026-12-01T05:00:00.000Z"
+        "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+        "link": "https://arxiv.org/abs/2612.00004",
+        "date": "2026-12-02T05:00:00.000Z"
       },
       {
-        "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-        "link": "https://arxiv.org/abs/2611.38092",
-        "date": "2026-12-01T05:00:00.000Z"
+        "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+        "link": "https://arxiv.org/abs/2612.00012",
+        "date": "2026-12-02T05:00:00.000Z"
       },
       {
-        "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
-        "link": "https://arxiv.org/abs/2611.38105",
-        "date": "2026-12-01T05:00:00.000Z"
+        "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+        "link": "https://arxiv.org/abs/2612.00018",
+        "date": "2026-12-02T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
