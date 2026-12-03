@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:00:52.317Z",
+  "generated": "2026-12-03T17:13:24.372Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,36 +38,36 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "Rethinking governance for AI at scale",
+        "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "date": "2026-12-03T14:00:00.000Z"
+      },
+      {
+        "title": "Building for two complementary modes of AI work",
+        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "date": "2026-12-03T14:00:00.000Z"
+      },
+      {
         "title": "Building the next cognitive network",
         "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
         "date": "2026-12-01T15:00:00.000Z"
-      },
-      {
-        "title": "Securing the enterprise with AI detection and response",
-        "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "date": "2026-12-01T13:00:00.000Z"
-      },
-      {
-        "title": "Raising the stakes for enterprise networks with AI modernization",
-        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-        "date": "2026-12-01T12:00:00.000Z"
       }
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
-        "link": "https://arxiv.org/abs/2612.00004",
-        "date": "2026-12-02T05:00:00.000Z"
+        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "link": "https://arxiv.org/abs/2612.02471",
+        "date": "2026-12-03T05:00:00.000Z"
       },
       {
-        "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
-        "link": "https://arxiv.org/abs/2612.00012",
-        "date": "2026-12-02T05:00:00.000Z"
+        "title": "A possible path towards intelligence",
+        "link": "https://arxiv.org/abs/2612.02533",
+        "date": "2026-12-03T05:00:00.000Z"
       },
       {
-        "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
-        "link": "https://arxiv.org/abs/2612.00018",
-        "date": "2026-12-02T05:00:00.000Z"
+        "title": "Language models as blind estimators of real-world health data",
+        "link": "https://arxiv.org/abs/2612.02538",
+        "date": "2026-12-03T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
