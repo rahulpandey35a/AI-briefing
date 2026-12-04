@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T17:13:24.372Z",
+  "generated": "2026-12-04T09:34:56.099Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-        "link": "https://arxiv.org/abs/2612.02471",
-        "date": "2026-12-03T05:00:00.000Z"
+        "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+        "link": "https://arxiv.org/abs/2612.04372",
+        "date": "2026-12-04T05:00:00.000Z"
       },
       {
-        "title": "A possible path towards intelligence",
-        "link": "https://arxiv.org/abs/2612.02533",
-        "date": "2026-12-03T05:00:00.000Z"
+        "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+        "link": "https://arxiv.org/abs/2612.04420",
+        "date": "2026-12-04T05:00:00.000Z"
       },
       {
-        "title": "Language models as blind estimators of real-world health data",
-        "link": "https://arxiv.org/abs/2612.02538",
-        "date": "2026-12-03T05:00:00.000Z"
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "link": "https://arxiv.org/abs/2612.04441",
+        "date": "2026-12-04T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
