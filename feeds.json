@@ -1,8 +1,13 @@
 {
-  "generated": "2026-12-06T11:40:42.779Z",
+  "generated": "2026-12-06T20:17:59.172Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
+      {
+        "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+        "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "date": "2026-11-30T13:31:36.000Z"
+      },
       {
         "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
         "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
@@ -12,11 +17,6 @@
         "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
         "link": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
         "date": "2026-11-16T14:01:15.000Z"
-      },
-      {
-        "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-        "link": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-        "date": "2026-11-09T13:31:34.000Z"
       }
     ],
     "AI Snake Oil": [
