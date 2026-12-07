@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T02:25:23.567Z",
+  "generated": "2026-12-07T13:01:57.260Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,6 +38,11 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "date": "2026-12-07T11:21:08.000Z"
+      },
+      {
         "title": "Rethinking governance for AI at scale",
         "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
         "date": "2026-12-03T14:00:00.000Z"
@@ -46,28 +51,23 @@
         "title": "Building for two complementary modes of AI work",
         "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
         "date": "2026-12-03T14:00:00.000Z"
-      },
-      {
-        "title": "Building the next cognitive network",
-        "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-        "date": "2026-12-01T15:00:00.000Z"
       }
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-        "link": "https://arxiv.org/abs/2612.04372",
-        "date": "2026-12-04T05:00:00.000Z"
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "link": "https://arxiv.org/abs/2612.06323",
+        "date": "2026-12-07T05:00:00.000Z"
       },
       {
-        "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-        "link": "https://arxiv.org/abs/2612.04420",
-        "date": "2026-12-04T05:00:00.000Z"
+        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "link": "https://arxiv.org/abs/2612.06327",
+        "date": "2026-12-07T05:00:00.000Z"
       },
       {
-        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-        "link": "https://arxiv.org/abs/2612.04441",
-        "date": "2026-12-04T05:00:00.000Z"
+        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "link": "https://arxiv.org/abs/2612.06334",
+        "date": "2026-12-07T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
