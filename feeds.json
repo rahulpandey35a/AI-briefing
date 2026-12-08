@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T13:01:57.260Z",
+  "generated": "2026-12-08T04:12:04.412Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,6 +38,11 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "date": "2026-12-07T18:28:21.000Z"
+      },
+      {
         "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
         "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
         "date": "2026-12-07T11:21:08.000Z"
@@ -45,11 +50,6 @@
       {
         "title": "Rethinking governance for AI at scale",
         "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-        "date": "2026-12-03T14:00:00.000Z"
-      },
-      {
-        "title": "Building for two complementary modes of AI work",
-        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
         "date": "2026-12-03T14:00:00.000Z"
       }
     ],
