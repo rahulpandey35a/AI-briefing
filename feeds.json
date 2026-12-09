@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:02:17.790Z",
+  "generated": "2026-12-09T05:29:04.232Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-        "link": "https://arxiv.org/abs/2612.08011",
-        "date": "2026-12-08T05:00:00.000Z"
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "link": "https://arxiv.org/abs/2612.11759",
+        "date": "2026-12-09T05:00:00.000Z"
       },
       {
-        "title": "State Tokens for Learning Agents: Steering Values After Training",
-        "link": "https://arxiv.org/abs/2612.08012",
-        "date": "2026-12-08T05:00:00.000Z"
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "link": "https://arxiv.org/abs/2612.11765",
+        "date": "2026-12-09T05:00:00.000Z"
       },
       {
-        "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-        "link": "https://arxiv.org/abs/2612.08013",
-        "date": "2026-12-08T05:00:00.000Z"
+        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+        "link": "https://arxiv.org/abs/2612.11766",
+        "date": "2026-12-09T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
