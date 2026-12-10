@@ -1,8 +1,13 @@
 {
-  "generated": "2026-12-09T20:31:32.610Z",
+  "generated": "2026-12-10T09:21:30.253Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
+      {
+        "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+        "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "date": "2026-12-07T14:02:45.000Z"
+      },
       {
         "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
         "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
@@ -12,11 +17,6 @@
         "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
         "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
         "date": "2026-11-23T14:11:17.000Z"
-      },
-      {
-        "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-        "link": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-        "date": "2026-11-16T14:01:15.000Z"
       }
     ],
     "AI Snake Oil": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-        "link": "https://arxiv.org/abs/2612.11759",
-        "date": "2026-12-09T05:00:00.000Z"
+        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+        "link": "https://arxiv.org/abs/2612.13797",
+        "date": "2026-12-10T05:00:00.000Z"
       },
       {
-        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-        "link": "https://arxiv.org/abs/2612.11765",
-        "date": "2026-12-09T05:00:00.000Z"
+        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+        "link": "https://arxiv.org/abs/2612.13798",
+        "date": "2026-12-10T05:00:00.000Z"
       },
       {
-        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-        "link": "https://arxiv.org/abs/2612.11766",
-        "date": "2026-12-09T05:00:00.000Z"
+        "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+        "link": "https://arxiv.org/abs/2612.13814",
+        "date": "2026-12-10T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
