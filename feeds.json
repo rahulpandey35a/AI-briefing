@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T09:21:30.253Z",
+  "generated": "2026-12-11T05:42:50.554Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-        "link": "https://arxiv.org/abs/2612.13797",
-        "date": "2026-12-10T05:00:00.000Z"
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "link": "https://arxiv.org/abs/2612.15599",
+        "date": "2026-12-11T05:00:00.000Z"
       },
       {
-        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-        "link": "https://arxiv.org/abs/2612.13798",
-        "date": "2026-12-10T05:00:00.000Z"
+        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "link": "https://arxiv.org/abs/2612.15625",
+        "date": "2026-12-11T05:00:00.000Z"
       },
       {
-        "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-        "link": "https://arxiv.org/abs/2612.13814",
-        "date": "2026-12-10T05:00:00.000Z"
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "link": "https://arxiv.org/abs/2612.15631",
+        "date": "2026-12-11T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
