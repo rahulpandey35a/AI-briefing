@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T05:42:50.554Z",
+  "generated": "2026-12-11T23:13:29.598Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,6 +38,11 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "Why dim software factories are the way forward",
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "date": "2026-12-11T18:23:07.000Z"
+      },
+      {
         "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
         "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
         "date": "2026-12-09T14:54:05.000Z"
@@ -46,11 +51,6 @@
         "title": "Fraud prevention as a catalyst for growth",
         "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
         "date": "2026-12-09T14:22:13.000Z"
-      },
-      {
-        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-        "date": "2026-12-08T17:00:00.000Z"
       }
     ],
     "arXiv — cs.AI": [
