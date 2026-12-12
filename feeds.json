@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:13:29.598Z",
+  "generated": "2026-12-12T14:33:55.675Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -57,17 +57,17 @@
       {
         "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
         "link": "https://arxiv.org/abs/2612.15599",
-        "date": "2026-12-11T05:00:00.000Z"
+        "date": "2026-12-12T05:00:00.000Z"
       },
       {
         "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
         "link": "https://arxiv.org/abs/2612.15625",
-        "date": "2026-12-11T05:00:00.000Z"
+        "date": "2026-12-12T05:00:00.000Z"
       },
       {
         "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
         "link": "https://arxiv.org/abs/2612.15631",
-        "date": "2026-12-11T05:00:00.000Z"
+        "date": "2026-12-12T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
