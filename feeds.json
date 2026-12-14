@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:16:01.712Z",
+  "generated": "2026-12-14T13:42:30.197Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,6 +38,11 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "date": "2026-12-14T10:00:00.000Z"
+      },
+      {
         "title": "Why dim software factories are the way forward",
         "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "date": "2026-12-11T18:23:07.000Z"
@@ -46,28 +51,23 @@
         "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
         "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
         "date": "2026-12-09T14:54:05.000Z"
-      },
-      {
-        "title": "Fraud prevention as a catalyst for growth",
-        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-        "date": "2026-12-09T14:22:13.000Z"
       }
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-        "link": "https://arxiv.org/abs/2612.15599",
-        "date": "2026-12-12T05:00:00.000Z"
+        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+        "link": "https://arxiv.org/abs/2612.17398",
+        "date": "2026-12-14T05:00:00.000Z"
       },
       {
-        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-        "link": "https://arxiv.org/abs/2612.15625",
-        "date": "2026-12-12T05:00:00.000Z"
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "link": "https://arxiv.org/abs/2612.17405",
+        "date": "2026-12-14T05:00:00.000Z"
       },
       {
-        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "link": "https://arxiv.org/abs/2612.15631",
-        "date": "2026-12-12T05:00:00.000Z"
+        "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+        "link": "https://arxiv.org/abs/2612.17422",
+        "date": "2026-12-14T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
