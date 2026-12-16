@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T11:57:28.378Z",
+  "generated": "2026-12-16T05:52:02.090Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -43,7 +43,7 @@
         "date": "2026-12-15T08:24:23.000Z"
       },
       {
-        "title": "The AI clone economy",
+        "title": "We might be easier to clone than we think",
         "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "date": "2026-12-14T18:07:49.000Z"
       },
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-        "link": "https://arxiv.org/abs/2612.19048",
-        "date": "2026-12-15T05:00:00.000Z"
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "link": "https://arxiv.org/abs/2612.22966",
+        "date": "2026-12-16T05:00:00.000Z"
       },
       {
-        "title": "The Last Mile of Model Safety: Targeted Model Repair",
-        "link": "https://arxiv.org/abs/2612.19057",
-        "date": "2026-12-15T05:00:00.000Z"
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "link": "https://arxiv.org/abs/2612.22969",
+        "date": "2026-12-16T05:00:00.000Z"
       },
       {
-        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-        "link": "https://arxiv.org/abs/2612.19067",
-        "date": "2026-12-15T05:00:00.000Z"
+        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+        "link": "https://arxiv.org/abs/2612.22981",
+        "date": "2026-12-16T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
