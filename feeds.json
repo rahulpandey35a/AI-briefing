@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T23:56:10.043Z",
+  "generated": "2026-12-17T05:37:31.282Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-        "link": "https://arxiv.org/abs/2612.22966",
-        "date": "2026-12-16T05:00:00.000Z"
+        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "link": "https://arxiv.org/abs/2612.25152",
+        "date": "2026-12-17T05:00:00.000Z"
       },
       {
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "link": "https://arxiv.org/abs/2612.22969",
-        "date": "2026-12-16T05:00:00.000Z"
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "link": "https://arxiv.org/abs/2612.25160",
+        "date": "2026-12-17T05:00:00.000Z"
       },
       {
-        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-        "link": "https://arxiv.org/abs/2612.22981",
-        "date": "2026-12-16T05:00:00.000Z"
+        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "link": "https://arxiv.org/abs/2612.25177",
+        "date": "2026-12-17T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
