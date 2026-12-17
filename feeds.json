@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T05:37:31.282Z",
+  "generated": "2026-12-17T12:48:04.194Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,6 +38,11 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "date": "2026-12-17T09:40:09.000Z"
+      },
+      {
         "title": "Bots have taken over the internet. The data confirms it",
         "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
         "date": "2026-12-16T14:00:00.000Z"
@@ -46,11 +51,6 @@
         "title": "Modernizing enterprise infrastructure for AI",
         "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
         "date": "2026-12-16T13:30:00.000Z"
-      },
-      {
-        "title": "Making data security an advantage in the AI era",
-        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-        "date": "2026-12-16T13:00:00.000Z"
       }
     ],
     "arXiv — cs.AI": [
