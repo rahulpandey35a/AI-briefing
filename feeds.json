@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T00:22:51.189Z",
+  "generated": "2026-12-18T09:22:54.972Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-        "link": "https://arxiv.org/abs/2612.25152",
-        "date": "2026-12-17T05:00:00.000Z"
+        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+        "link": "https://arxiv.org/abs/2612.27260",
+        "date": "2026-12-18T05:00:00.000Z"
       },
       {
-        "title": "Calibrating Agentic LLMs for Clinical Prediction",
-        "link": "https://arxiv.org/abs/2612.25160",
-        "date": "2026-12-17T05:00:00.000Z"
+        "title": "Reliable Activation Steering under Sampling",
+        "link": "https://arxiv.org/abs/2612.27282",
+        "date": "2026-12-18T05:00:00.000Z"
       },
       {
-        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-        "link": "https://arxiv.org/abs/2612.25177",
-        "date": "2026-12-17T05:00:00.000Z"
+        "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "link": "https://arxiv.org/abs/2612.27320",
+        "date": "2026-12-18T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
