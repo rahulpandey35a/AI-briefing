@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:07:42.274Z",
+  "generated": "2026-12-21T14:52:01.715Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-        "link": "https://arxiv.org/abs/2612.27260",
-        "date": "2026-12-18T05:00:00.000Z"
+        "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+        "link": "https://arxiv.org/abs/2612.29581",
+        "date": "2026-12-21T05:00:00.000Z"
       },
       {
-        "title": "Reliable Activation Steering under Sampling",
-        "link": "https://arxiv.org/abs/2612.27282",
-        "date": "2026-12-18T05:00:00.000Z"
+        "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+        "link": "https://arxiv.org/abs/2612.29645",
+        "date": "2026-12-21T05:00:00.000Z"
       },
       {
-        "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-        "link": "https://arxiv.org/abs/2612.27320",
-        "date": "2026-12-18T05:00:00.000Z"
+        "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+        "link": "https://arxiv.org/abs/2612.29654",
+        "date": "2026-12-21T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
