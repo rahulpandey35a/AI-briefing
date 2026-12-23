@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T05:44:18.504Z",
+  "generated": "2026-12-23T13:31:43.043Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-        "link": "https://arxiv.org/abs/2612.31364",
-        "date": "2026-12-22T05:00:00.000Z"
+        "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+        "link": "https://arxiv.org/abs/2612.35591",
+        "date": "2026-12-23T05:00:00.000Z"
       },
       {
-        "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-        "link": "https://arxiv.org/abs/2612.31382",
-        "date": "2026-12-22T05:00:00.000Z"
+        "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+        "link": "https://arxiv.org/abs/2612.35695",
+        "date": "2026-12-23T05:00:00.000Z"
       },
       {
-        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-        "link": "https://arxiv.org/abs/2612.31455",
-        "date": "2026-12-22T05:00:00.000Z"
+        "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+        "link": "https://arxiv.org/abs/2612.35709",
+        "date": "2026-12-23T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
