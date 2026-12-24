@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T10:02:04.285Z",
+  "generated": "2026-12-24T18:36:53.091Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -38,6 +38,11 @@
     ],
     "MIT Technology Review": [
       {
+        "title": "AI is giving people an extreme case of future shock",
+        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "date": "2026-12-24T10:00:00.000Z"
+      },
+      {
         "title": "See the data behind our investigation of deaths at the border",
         "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
         "date": "2026-12-23T17:00:00.000Z"
@@ -46,11 +51,6 @@
         "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
         "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
         "date": "2026-12-23T17:00:00.000Z"
-      },
-      {
-        "title": "AI in science: 5 existential questions, answered",
-        "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-        "date": "2026-12-22T10:00:00.000Z"
       }
     ],
     "arXiv — cs.AI": [
