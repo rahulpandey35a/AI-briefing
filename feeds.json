@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:18:46.995Z",
+  "generated": "2026-12-24T10:02:04.285Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-        "link": "https://arxiv.org/abs/2612.35591",
-        "date": "2026-12-23T05:00:00.000Z"
+        "title": "(Why) Are AI Models Dishonest?",
+        "link": "https://arxiv.org/abs/2612.37768",
+        "date": "2026-12-24T05:00:00.000Z"
       },
       {
-        "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-        "link": "https://arxiv.org/abs/2612.35695",
-        "date": "2026-12-23T05:00:00.000Z"
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "link": "https://arxiv.org/abs/2612.37838",
+        "date": "2026-12-24T05:00:00.000Z"
       },
       {
-        "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
-        "link": "https://arxiv.org/abs/2612.35709",
-        "date": "2026-12-23T05:00:00.000Z"
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "link": "https://arxiv.org/abs/2612.37840",
+        "date": "2026-12-24T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
