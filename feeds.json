@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T01:12:37.629Z",
+  "generated": "2026-12-25T10:09:28.121Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "(Why) Are AI Models Dishonest?",
-        "link": "https://arxiv.org/abs/2612.37768",
-        "date": "2026-12-24T05:00:00.000Z"
+        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "link": "https://arxiv.org/abs/2612.39780",
+        "date": "2026-12-25T05:00:00.000Z"
       },
       {
-        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-        "link": "https://arxiv.org/abs/2612.37838",
-        "date": "2026-12-24T05:00:00.000Z"
+        "title": "Safe Automated Research",
+        "link": "https://arxiv.org/abs/2612.39815",
+        "date": "2026-12-25T05:00:00.000Z"
       },
       {
-        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-        "link": "https://arxiv.org/abs/2612.37840",
-        "date": "2026-12-24T05:00:00.000Z"
+        "title": "Design and Analysis of Nano Medical Foundation Models",
+        "link": "https://arxiv.org/abs/2612.39824",
+        "date": "2026-12-25T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
