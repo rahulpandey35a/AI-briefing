@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T06:52:38.005Z",
+  "generated": "2026-12-29T17:05:14.006Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-        "link": "https://arxiv.org/abs/2612.39780",
-        "date": "2026-12-25T05:00:00.000Z"
+        "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+        "link": "https://arxiv.org/abs/2612.41482",
+        "date": "2026-12-29T05:00:00.000Z"
       },
       {
-        "title": "Safe Automated Research",
-        "link": "https://arxiv.org/abs/2612.39815",
-        "date": "2026-12-25T05:00:00.000Z"
+        "title": "Penelope Chess: Two Paths to Victory",
+        "link": "https://arxiv.org/abs/2612.41516",
+        "date": "2026-12-29T05:00:00.000Z"
       },
       {
-        "title": "Design and Analysis of Nano Medical Foundation Models",
-        "link": "https://arxiv.org/abs/2612.39824",
-        "date": "2026-12-25T05:00:00.000Z"
+        "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+        "link": "https://arxiv.org/abs/2612.41536",
+        "date": "2026-12-29T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
