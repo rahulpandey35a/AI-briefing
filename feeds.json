@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:23:34.500Z",
+  "generated": "2026-12-30T05:55:42.623Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-        "link": "https://arxiv.org/abs/2612.41482",
-        "date": "2026-12-29T05:00:00.000Z"
+        "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+        "link": "https://arxiv.org/abs/2612.45468",
+        "date": "2026-12-30T05:00:00.000Z"
       },
       {
-        "title": "Penelope Chess: Two Paths to Victory",
-        "link": "https://arxiv.org/abs/2612.41516",
-        "date": "2026-12-29T05:00:00.000Z"
+        "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+        "link": "https://arxiv.org/abs/2612.45484",
+        "date": "2026-12-30T05:00:00.000Z"
       },
       {
-        "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-        "link": "https://arxiv.org/abs/2612.41536",
-        "date": "2026-12-29T05:00:00.000Z"
+        "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+        "link": "https://arxiv.org/abs/2612.45506",
+        "date": "2026-12-30T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
