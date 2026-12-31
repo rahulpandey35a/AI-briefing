@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:11:23.751Z",
+  "generated": "2026-12-31T05:57:10.162Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-        "link": "https://arxiv.org/abs/2612.45468",
-        "date": "2026-12-30T05:00:00.000Z"
+        "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+        "link": "https://arxiv.org/abs/2612.47202",
+        "date": "2026-12-31T05:00:00.000Z"
       },
       {
-        "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-        "link": "https://arxiv.org/abs/2612.45484",
-        "date": "2026-12-30T05:00:00.000Z"
+        "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+        "link": "https://arxiv.org/abs/2612.47203",
+        "date": "2026-12-31T05:00:00.000Z"
       },
       {
-        "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-        "link": "https://arxiv.org/abs/2612.45506",
-        "date": "2026-12-30T05:00:00.000Z"
+        "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+        "link": "https://arxiv.org/abs/2612.47207",
+        "date": "2026-12-31T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
