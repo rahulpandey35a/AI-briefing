@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:17:32.866Z",
+  "generated": "2027-01-01T06:23:43.581Z",
   "feeds": {
     "The Batch": [],
     "Import AI": [
@@ -55,19 +55,19 @@
     ],
     "arXiv — cs.AI": [
       {
-        "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-        "link": "https://arxiv.org/abs/2612.47202",
-        "date": "2026-12-31T05:00:00.000Z"
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "link": "https://arxiv.org/abs/2612.49216",
+        "date": "2027-01-01T05:00:00.000Z"
       },
       {
-        "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-        "link": "https://arxiv.org/abs/2612.47203",
-        "date": "2026-12-31T05:00:00.000Z"
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "link": "https://arxiv.org/abs/2612.49247",
+        "date": "2027-01-01T05:00:00.000Z"
       },
       {
-        "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-        "link": "https://arxiv.org/abs/2612.47207",
-        "date": "2026-12-31T05:00:00.000Z"
+        "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+        "link": "https://arxiv.org/abs/2612.49257",
+        "date": "2027-01-01T05:00:00.000Z"
       }
     ],
     "Stanford HAI": []
